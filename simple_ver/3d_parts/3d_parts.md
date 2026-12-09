@@ -24,11 +24,15 @@
 
 ![sum_yoke_main](sum_yoke_main.png)![sum_yow_handle](sum_yow_handle.png)![sum_th_nob](sum_th_nob.png)
 
+ヨークハンドルは面取り部（角ばっている方）をベッドにつけてプリントしてください。フィレット部（角丸い方）を上にしてください。
+
+![sum_yoke_main](sum_yoke_main.png)
+
 ゼンマイバネは、太っている方がエルロン用。痩せている方がヨー用です。
 
 ![sum_zenmai_large](sum_zenmai_large.png)![sum_zenmai_small](sum_zenmai_small.png)
 
-他は特に注意点ありません。
+他はプリントできる向きに適宜回転してプリントしてください。
 
 ![sum_al_main](sum_al_main.png)
 ![sum_ele_mount](sum_ele_mount.png)
