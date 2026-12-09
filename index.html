@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<link href="./common/style.css" rel="stylesheet">
-    <title>自作フライトシミュレーター用操縦桿</title>
+    <title>フライトシミュレーター用ヨーク型操縦桿 FSyoke</title>
 
 </head>
 
@@ -13,29 +13,135 @@
 
 
     <div class="header">
-        <div class="logo"><a href="./index.html">全自動の時間です</a></div>
+        <div class="logo"><a href="./index.html">ヨーク型操縦桿 FSyoke</a></div>
     </div>
 
 
     <div class="wrapper">
 
         <div class="main">
-		<h1>自作フライトシミュレーター用操縦桿</h1>
-<h2>DIY Flight Simulator Controller</h2>
-<p>自作フライトシミュレーター用操縦桿の開発・製作情報を公開するページです。</p>
+		<h1>フライトシミュレーター用ヨーク型操縦桿 FSyoke</h1>
+<p>安価な電子部品と3Dプリンターを使って作る、ヨーク型操縦桿です。</p>
+<p><img alt="top001" src="top001.JPG" /></p>
+<hr />
+<h2>このプロジェクトについて</h2>
+<p>市販のフライトシミュレーター用ヨーク型操縦桿は、比較的高価なものが多く、気軽に導入するには少しハードルがあります。</p>
+<p>そこで、電子工作と3Dプリンターにて、低コストで製作できるUSB接続の操縦桿を開発しました。</p>
+<hr />
+<h2>この操縦桿の長所</h2>
 <ul>
-<li>設計資料</li>
-<li>回路・電子工作</li>
-<li>3Dプリント部品</li>
-<li>組み立て方法</li>
-<li>動作確認・使用方法</li>
+<li>
+<p><strong>低コスト</strong><br />
+  3Dプリンターで機構部印刷。あと電子部品とネジ合わせて2000円程度購入すれば作成できることを目指しています。</p>
+</li>
+<li>
+<p><strong>ヨーペダルじゃなくてヨーハンドル</strong><br />
+  ヨー操作（垂直尾翼操作）をペダル式で無く、ハンドル式にしました。利点は3つ。</p>
+<ul>
+<li>小型化できる。</li>
+<li>部品点数が少ないので故障リスクが低い</li>
+<li>寒い冬はこたつで操縦できる</li>
 </ul>
-<p>現在、公開準備中です。</p>
+</li>
+<li>
+<p><strong>USB HID接続</strong><br />
+  USB HIDゲームコントローラーとして認識するため、専用ドライバーを必要としない構成です。</p>
+</li>
+<li>
+<p><strong>修理・改造が容易</strong><br />
+  秋葉原で購入できる調達しやすい電子部品を使用してます。ネジもホームセンターで調達しやすいものを使います。全体的に故障した部品を交換しやすい設計を目指しています。</p>
+</li>
+</ul>
+<h2>この操縦桿の短所</h2>
+<ul>
+<li>
+<p><strong>ヨーペダルが無い</strong><br />
+  本格的なコックピットにはヨーペダルが欲しいところですが、無いです。手で操作するハンドル式です</p>
+</li>
+<li>
+<p><strong>サポートが薄い</strong><br />
+  個人で作っているため問い合わせ等サポートに充てる時間が少ないです。厚いサポートが欲しい方は市販品の購入をお勧めします。</p>
+</li>
+</ul>
+<hr />
+<h2>操作方法</h2>
+<video controls width="70%" playsinline muted preload="metadata" src="top002.mp4"></video>
+
+<h4>エルロン</h4>
+<p>ユークを旋回します</p>
+<p><img alt="cont_yoke" src="cont_yoke.jpeg" /></p>
+<h4>エレベーター</h4>
+<p>ヨークを押し引きします</p>
+<p><img alt="cont_ele" src="cont_ele.webp" /></p>
+<h4>ヨー</h4>
+<p>ハンドルを左右に傾けます</p>
+<p><img alt="cont_yow" src="cont_yow.png" /></p>
+<h4>スロットル</h4>
+<p>上下に動かします</p>
+<p><img alt="cont_sh" src="cont_sh.webp" /></p>
+<hr />
+<h2>モデル紹介</h2>
+<h3>1. シンプル版 プロジェクト名 : FSyoke010</h3>
+<p><img alt="all_simple_ver" src="all_simple_ver.jpg" /></p>
+<h4>概要</h4>
+<p>最もシンプルで、低コストに製作できる基本モデルです。</p>
+<p>一般的なボリューム（可変抵抗器）を角度センサーとして使用し、マイコンで読み取った操作量をUSB HIDゲームコントローラーとしてPCに送信します。
+電子回路はブレッドボードを使用した構成とし、はんだ付けを最小限に抑えています。プログラムも極力シンプルに抑えています。
+理解しやすく、初めて製作する方におすすめのモデルです。</p>
+<h4>作り方と詳細データ</h4>
+<p><a href="simple_ver/3d_parts/3d_parts.html">3Dプリント部品</a></p>
+<p><a href="simple_ver/other_parts/other_parts.html">3Dプリント部品以外の必要部品</a></p>
+<p><a href="simple_ver/assembly/index.html">組み立て方法</a></p>
+<p><a href="simple_ver/circuit/index.html">電子回路</a></p>
+<p><a href="simple_ver/program/index.html">プログラム</a></p>
+<h4>使用方法</h4>
+<p>完成した操縦桿をUSBケーブルでPCに接続すると、一般的なゲームコントローラーとして認識されます。</p>
+<p>フライトシミュレーター側でコントローラーの軸を割り当てて使用します。</p>
+<p>FlightGearなどのフライトシミュレーターで使用できます。</p>
+<p>試してないのですが、MSFS2020 / X-Plane でも使用可能かと思います。</p>
+<hr />
+<h3>2. 専用基板版</h3>
+<p><badge color="warning">Coming Soon</badge></p>
+<p>シンプル版のブレッドボード回路を専用基板にまとめたモデルです。</p>
+<p>配線を整理し、組み立てやすさと完成品としての扱いやすさを向上させることを目指しています。</p>
+<hr />
+<h3>3. 高耐久版（磁気センサー方式）</h3>
+<p><badge color="warning">Coming Soon</badge></p>
+<p>ボリューム（可変抵抗器）の代わりに、非接触式の磁気センサーを採用したモデルです。</p>
+<p>ポテンショメーターは内部の接点が摺動する構造のため、長期間使用すると接点の摩耗が発生します。</p>
+<p>磁気センサー方式では、磁石の回転角度を非接触で検出するため、接点摩耗がありません。</p>
+<p>より長期間の使用や耐久性を重視する方向けのモデルとして開発を予定しています。</p>
+<hr />
+<h2>動作確認環境</h2>
+<ul>
+<li>マイコン：RP2040-Zero</li>
+<li>開発環境：Arduino IDE ver2.3.10</li>
+<li>ジョイスティックライブラリ元 : Raspberry Pi Pico/RP2040/RP2350 by Earle F Philhower, III ver.6.3.2</li>
+<li>接続方式：USB HID</li>
+<li>動作確認ソフト：FlightGear</li>
+<li>動作確認PC : Macbook Air M1</li>
+</ul>
+<hr />
+<h2>ライセンス・利用について</h2>
+<p>公開データは、資料の種類によってライセンスを分けています。</p>
+<ul>
+<li><strong>3Dモデルデータ（STL）：</strong> 原作者の表示・非営利利用・改変可</li>
+<li><strong>組み立て説明書：</strong> 原作者の表示・非営利利用・改変不可</li>
+<li><strong>回路図：</strong> 自由利用を基本とする</li>
+<li><strong>プログラム・その他設計資料：</strong> 自由利用を基本とする</li>
+</ul>
+<hr />
+<h2>お問い合わせ・フィードバック</h2>
+<p>動作報告、不具合の情報、などがありましたら、お知らせください。</p>
+<p>メール sugan@mua.biglobe.ne.jp</p>
+<hr />
+<h2>更新履歴</h2>
+<p>2026/12/09 HP初公開</p>
 	    </div>
     </div>
     <HR>
     <div class="footer">
-	    <div><a href="./about/index.html">>about me</a></div>
+	    <div><a href="./index.html">>home</a></div>
     </div>
 
 

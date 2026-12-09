@@ -1,2 +1,1 @@
-# flightsim_cont
-DIY Flight Simulator Controller
+Please take a look at index.html.
