@@ -2,7 +2,9 @@
 
 ## プリントSTLデータ配布場所
 
-printables にて配布しています。
+[printables にてダウンロード](https://www.printables.com/model/1948840-fsyoke-yoke-style-flight-simulator-controller)できます。
+
+![pri_screenshot](pri_screenshot.png)
 
 ## 3Dプリント部品解説
 
