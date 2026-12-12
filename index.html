@@ -15,6 +15,9 @@
     <div class="header">
         <div class="logo"><a href="./index.html">ヨーク型操縦桿 FSyoke</a></div>
     </div>
+    <div style="text-align: right; font-size: 0.8em">
+        3Dプリンターお持ちでない方へ。<a target="_blank" href="https://fsyoke.booth.pm/items/9363463">プリント済み部品のセットを販売しています。送料込¥3070</a>
+    </div>
 
 
     <div class="wrapper">
@@ -27,6 +30,54 @@
 <h2>このプロジェクトについて</h2>
 <p>市販のフライトシミュレーター用ヨーク型操縦桿は、比較的高価なものが多く、気軽に導入するには少しハードルがあります。</p>
 <p>そこで、電子工作と3Dプリンターにて、低コストで製作できるUSB接続の操縦桿を開発しました。</p>
+<hr />
+<h2>操作方法</h2>
+<video controls width="70%" playsinline muted preload="metadata" src="top002.mp4"></video>
+
+<h4>エルロン</h4>
+<p>ユークを旋回します</p>
+<p><img alt="cont_yoke" src="cont_yoke.jpeg" /></p>
+<h4>エレベーター</h4>
+<p>ヨークを押し引きします</p>
+<p><img alt="cont_ele" src="cont_ele.webp" /></p>
+<h4>ヨー</h4>
+<p>ハンドルを左右に傾けます</p>
+<p><img alt="cont_yow" src="cont_yow.png" /></p>
+<h4>スロットル</h4>
+<p>上下に動かします</p>
+<p><img alt="cont_sh" src="cont_sh.webp" /></p>
+<hr />
+<h2>モデル紹介</h2>
+<h3>1. シンプル版 プロジェクト名 : FSyoke010</h3>
+<p><img alt="all_simple_ver" src="all_simple_ver.jpg" /></p>
+<h4>概要</h4>
+<p>最もシンプルで、低コストに製作できる基本モデルです。</p>
+<p>一般的なボリューム（可変抵抗器）を角度センサーとして使用し、マイコンで読み取った操作量をUSB HIDゲームコントローラーとしてPCに送信します。
+電子回路はブレッドボードを使用した構成とし、はんだ付けを最小限に抑えています。プログラムも極力シンプルに抑えています。
+理解しやすく、初めて製作する方におすすめのモデルです。</p>
+<h4>作り方と詳細データ</h4>
+<p><a href="simple_ver/3d_parts/3d_parts.html">3Dプリント部品</a> 販売始めました</p>
+<p><a href="simple_ver/other_parts/other_parts.html">3Dプリント部品以外の必要部品</a></p>
+<p><a href="simple_ver/assembly/index.html">組み立て方法</a></p>
+<p><a href="simple_ver/circuit/index.html">電子回路</a></p>
+<p><a href="simple_ver/program/index.html">プログラム</a></p>
+<h4>使用方法</h4>
+<p>完成した操縦桿をUSBケーブルでPCに接続すると、一般的なゲームコントローラーとして認識されます。</p>
+<p>フライトシミュレーター側でコントローラーの軸を割り当てて使用します。</p>
+<p>FlightGearなどのフライトシミュレーターで使用できます。</p>
+<p>試してないのですが、MSFS2020 / X-Plane でも使用可能かと思います。</p>
+<hr />
+<h3>2. 専用基板版</h3>
+<p><badge color="warning">Coming Soon</badge></p>
+<p>シンプル版のブレッドボード回路を専用基板にまとめたモデルです。</p>
+<p>配線を整理し、組み立てやすさと完成品としての扱いやすさを向上させることを目指しています。</p>
+<hr />
+<h3>3. 高耐久版（磁気センサー方式）</h3>
+<p><badge color="warning">Coming Soon</badge></p>
+<p>ボリューム（可変抵抗器）の代わりに、非接触式の磁気センサーを採用したモデルです。</p>
+<p>ポテンショメーターは内部の接点が摺動する構造のため、長期間使用すると接点の摩耗が発生します。</p>
+<p>磁気センサー方式では、磁石の回転角度を非接触で検出するため、接点摩耗がありません。</p>
+<p>より長期間の使用や耐久性を重視する方向けのモデルとして開発を予定しています。</p>
 <hr />
 <h2>この操縦桿の長所</h2>
 <ul>
@@ -63,54 +114,6 @@
   個人で作っているため問い合わせ等サポートに充てる時間が少ないです。厚いサポートが欲しい方は市販品の購入をお勧めします。</p>
 </li>
 </ul>
-<hr />
-<h2>操作方法</h2>
-<video controls width="70%" playsinline muted preload="metadata" src="top002.mp4"></video>
-
-<h4>エルロン</h4>
-<p>ユークを旋回します</p>
-<p><img alt="cont_yoke" src="cont_yoke.jpeg" /></p>
-<h4>エレベーター</h4>
-<p>ヨークを押し引きします</p>
-<p><img alt="cont_ele" src="cont_ele.webp" /></p>
-<h4>ヨー</h4>
-<p>ハンドルを左右に傾けます</p>
-<p><img alt="cont_yow" src="cont_yow.png" /></p>
-<h4>スロットル</h4>
-<p>上下に動かします</p>
-<p><img alt="cont_sh" src="cont_sh.webp" /></p>
-<hr />
-<h2>モデル紹介</h2>
-<h3>1. シンプル版 プロジェクト名 : FSyoke010</h3>
-<p><img alt="all_simple_ver" src="all_simple_ver.jpg" /></p>
-<h4>概要</h4>
-<p>最もシンプルで、低コストに製作できる基本モデルです。</p>
-<p>一般的なボリューム（可変抵抗器）を角度センサーとして使用し、マイコンで読み取った操作量をUSB HIDゲームコントローラーとしてPCに送信します。
-電子回路はブレッドボードを使用した構成とし、はんだ付けを最小限に抑えています。プログラムも極力シンプルに抑えています。
-理解しやすく、初めて製作する方におすすめのモデルです。</p>
-<h4>作り方と詳細データ</h4>
-<p><a href="simple_ver/3d_parts/3d_parts.html">3Dプリント部品</a></p>
-<p><a href="simple_ver/other_parts/other_parts.html">3Dプリント部品以外の必要部品</a></p>
-<p><a href="simple_ver/assembly/index.html">組み立て方法</a></p>
-<p><a href="simple_ver/circuit/index.html">電子回路</a></p>
-<p><a href="simple_ver/program/index.html">プログラム</a></p>
-<h4>使用方法</h4>
-<p>完成した操縦桿をUSBケーブルでPCに接続すると、一般的なゲームコントローラーとして認識されます。</p>
-<p>フライトシミュレーター側でコントローラーの軸を割り当てて使用します。</p>
-<p>FlightGearなどのフライトシミュレーターで使用できます。</p>
-<p>試してないのですが、MSFS2020 / X-Plane でも使用可能かと思います。</p>
-<hr />
-<h3>2. 専用基板版</h3>
-<p><badge color="warning">Coming Soon</badge></p>
-<p>シンプル版のブレッドボード回路を専用基板にまとめたモデルです。</p>
-<p>配線を整理し、組み立てやすさと完成品としての扱いやすさを向上させることを目指しています。</p>
-<hr />
-<h3>3. 高耐久版（磁気センサー方式）</h3>
-<p><badge color="warning">Coming Soon</badge></p>
-<p>ボリューム（可変抵抗器）の代わりに、非接触式の磁気センサーを採用したモデルです。</p>
-<p>ポテンショメーターは内部の接点が摺動する構造のため、長期間使用すると接点の摩耗が発生します。</p>
-<p>磁気センサー方式では、磁石の回転角度を非接触で検出するため、接点摩耗がありません。</p>
-<p>より長期間の使用や耐久性を重視する方向けのモデルとして開発を予定しています。</p>
 <hr />
 <h2>動作確認環境</h2>
 <ul>

@@ -6,6 +6,14 @@
 
 ![pri_screenshot](pri_screenshot.png)
 
+## 3Dプリント済み部品の販売
+
+3Dプリンターお持ちでない方へ。プリント済み部品のセットを BOOTH で販売しています。送料込¥3070。ネジも同梱です。
+
+[BOOTHで見る↗️](https://fsyoke.booth.pm/items/9363463)
+
+![both_parts](both_parts.jpg)
+
 ## 3Dプリント部品解説
 
 - 材料 ： PLA
